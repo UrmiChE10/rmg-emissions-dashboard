@@ -1,0 +1,6 @@
+factor,scope,value,unit,source,url
+grid_electricity,Scope 2,0.7415,kg CO2 per kWh,"Bangladesh grid average 2023 (Ember, reported by The Daily Star)",https://www.thedailystar.net/business/news/bangladesh-power-system-gets-dirtier-rapid-coal-use-growth-3582036
+natural_gas,Scope 1,56100.0,kg CO2 per TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.2 default",https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/2_Volume2/V2_2_Ch2_Stationary_Combustion.pdf
+natural_gas_ncv,-,36.0,MJ per m3,Assumption: typical net calorific value of Bangladesh pipeline gas (check your gas bill or supplier),
+diesel,Scope 1,74100.0,kg CO2 per TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.2 default",https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/2_Volume2/V2_2_Ch2_Stationary_Combustion.pdf
+diesel_ncv,-,36.1,MJ per litre,Assumption: 43.0 MJ/kg x 0.84 kg/L,
